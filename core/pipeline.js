@@ -8,7 +8,7 @@ class Pipeline {
   // 注册插件
   use(plugin) {
     if (!plugin.name || typeof plugin.execute !== "function") {
-      throw new Error("插件必须包含 name 和 excute 方法");
+      throw new Error("插件必须包含 name 和 execute 方法");
     }
 
     this.plugins.push(plugin);

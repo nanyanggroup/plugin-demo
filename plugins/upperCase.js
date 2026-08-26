@@ -1,4 +1,4 @@
-// plugin/upperCase.js
+// plugins/upperCase.js
 
 module.exports = {
   name: 'upperCase',
